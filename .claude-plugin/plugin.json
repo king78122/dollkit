@@ -1,0 +1,13 @@
+{
+  "name": "dollkit",
+  "version": "1.0.0",
+  "description": "Turn a character turnaround into an editable 3D model whose garments, hair and props are separate parts on one skeleton. 把角色設定圖做成可以換裝的 3D 模型",
+  "author": {
+    "name": "寒冬冰心",
+    "url": "https://github.com/king78122"
+  },
+  "homepage": "https://github.com/king78122/dollkit",
+  "repository": "https://github.com/king78122/dollkit",
+  "license": "MIT",
+  "keywords": ["3d", "blender", "character", "modeling", "gltf", "concept-art"]
+}

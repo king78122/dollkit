@@ -1,0 +1,17 @@
+{
+  "name": "king78122",
+  "description": "Build clean, dress-up 3D characters in Blender from a character sheet",
+  "owner": {
+    "name": "寒冬冰心",
+    "url": "https://github.com/king78122"
+  },
+  "plugins": [
+    {
+      "name": "dollkit",
+      "source": "./",
+      "description": "Turn a character turnaround into an editable 3D model whose garments, hair and props are separate parts on one skeleton. 把角色設定圖做成可以換裝的 3D 模型",
+      "category": "design",
+      "tags": ["3d", "blender", "character", "modeling", "gltf"]
+    }
+  ]
+}
